@@ -1,0 +1,5 @@
+# Fixed follow-up plan before evaluation of session E
+
+Use the original session T matched fit and preprocessing, with the original 42 checkpoint, no adaptation or tuning on E. Score all available E trials by participant and pooled, checking trial order and classes. Repeat the same 30 masks at each of 5, 11 and 16 channels from seed 20261218. Primary contrast is frequency SVM versus EEGNet with the original mean/zero treatment and with common ridge at five missing electrodes. Include zeroing, frequency mean replacement and shared ridge where applicable for all five models. Compare absolute macro F1, change from clean and percentage of clean score retained. Explore participant and mask uncertainty. Keep every level regardless of direction. Treat the second day as a temporal check in the same participants. This is a local plan after the first-session analysis, without external preregistration.
+
+Separately vary EEGNet training seeds 43–47 on the same T split and evaluate clean, zero and ridge over the same masks. Hold hardware, model and input trials fixed within the latency benchmark. Measure epoch-to-prediction including recovery. No claims of online deployment.

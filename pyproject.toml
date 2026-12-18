@@ -1,0 +1,39 @@
+
+# ============================================
+# EEG DATA PROJECT
+# pyproject.toml
+# ============================================
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "eeg-data-project"
+version = "0.1.0"
+description = "EEG-based brain-computer interface research project"
+requires-python = ">=3.14"
+dependencies = [
+    "numpy",
+    "pandas",
+    "scipy",
+    "scikit-learn",
+    "mne",
+    "matplotlib",
+    "torch",
+    "joblib",
+    "threadpoolctl"
+]
+
+[project.optional-dependencies]
+research = ["jupyterlab", "ipykernel", "nbclient", "nbformat", "seaborn", "jinja2", "pytest"]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

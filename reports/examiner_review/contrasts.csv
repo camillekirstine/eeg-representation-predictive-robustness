@@ -1,0 +1,7 @@
+missing,contrast,mean_points,lo95,hi95
+5,"SVM change from clean minus EEGNet change, both ridge",1.147351533769038,-0.36955022333408066,2.781151114796868
+5,"SVM minus EEGNet gap, ridge pair minus mean/zero pair",-15.273375760289522,-22.969886825989267,-7.73829159903689
+11,"SVM change from clean minus EEGNet change, both ridge",4.571067466565363,1.3797976591853502,8.294103645331631
+11,"SVM minus EEGNet gap, ridge pair minus mean/zero pair",-12.824426283678497,-19.99262923998281,-5.581948735592389
+16,"SVM change from clean minus EEGNet change, both ridge",9.398386259133057,3.2613958832328915,15.600190726489704
+16,"SVM minus EEGNet gap, ridge pair minus mean/zero pair",-5.236798921599457,-11.025388667044133,0.212696063788878
